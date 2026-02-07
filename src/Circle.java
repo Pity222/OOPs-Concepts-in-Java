@@ -13,4 +13,8 @@ public class Circle extends Shape {
         this.radius = radius;
     }
 
+    int value=200;
+
+
+
 }
