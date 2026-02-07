@@ -1,9 +1,0 @@
-public class Data {
-
-    Data(){
-
-
-    }
-
-
-}
